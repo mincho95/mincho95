@@ -23,20 +23,35 @@
 
 ---
 
-## 🚀 Projets
+## 🤖 Projets IA
 
 | Projet | Description | Stack |
 |---|---|---|
-| [**EnderLauncher**](https://github.com/mincho95/EnderLauncher) | Launcher Minecraft moddé, construit sur Selvania Launcher. J'y ai ajouté le service qui distribue les fichiers du pack (nginx en conteneur, publié par un tunnel Cloudflare, sans port ouvert), un panneau web de gestion des mods accessible uniquement par tunnel SSH, et des versions publiées pour Windows, macOS et Linux avec mise à jour automatique. | Electron · Node.js · Python · nginx |
-| [**myDeVinci — Thème sombre**](https://github.com/mincho95/devinci-dark-firefox) | Extension Firefox [publiée sur le catalogue Mozilla](https://addons.mozilla.org/fr/firefox/addon/mydevinci-th%C3%A8me-sombre/) pour le portail étudiant de De Vinci : thème sombre appliqué sans toucher au HTML du site, recoloration des styles en ligne par calcul de luminance WCAG, connexion automatique configurable. Signature et publication automatisées via l'API Mozilla. | JavaScript · CSS · WebExtensions · Python |
-| [**Portfolio**](https://paul-fery.pages.dev) | Études de cas de mes projets, dont les deux applications en production. Site statique sans dépendance, CSP stricte, tests automatisés et intégration continue. | HTML · CSS · JS · Node.js |
-| [**La Malédiction de Drakthar**](https://github.com/mincho95/epic-digital-day) | Site de présentation d'un jeu de plateau à rôle caché, projet d'équipe de l'Epic Digital Day. | HTML · CSS |
+| [**labo-cyber-agent**](https://github.com/mincho95/labo-cyber-agent) | Agent IA de cybersécurité **auto-améliorant**, 100 % local : un Qwen3-Coder 30B agit via `tool_calls` natifs dans une VM jetable sur des cibles volontairement vulnérables. Score déterministe + juge LLM, paliers vert/orange/rouge, kill switch, réseau confiné par nftables. | Python · PHP/Symfony · MLX · llama.cpp · UTM |
+| [**huis-agent-comptable**](https://github.com/mincho95/huis-agent-comptable) | Suggestion de devis par LLM local **sans jamais lui laisser calculer un prix** : moteur déterministe en centimes, sortie contrainte par schéma, prompt anti-injection, worker sandboxé sans réseau, benchmark de modèles. | Python · llama.cpp · JSON Schema |
+| [**huis-admin-panel**](https://github.com/mincho95/huis-admin-panel) | Pipeline mail → LLM local (sans aucun pouvoir) → fiche JSON → panel d'administration. Un compte de service, un profil sandbox et des règles pf par bloc ; Argon2id + TOTP. | Python · SQLite · sandbox-exec · pf |
 
-> Le code des applications en production appartient à l'entreprise et reste privé : leur architecture est détaillée sur [mon portfolio](https://paul-fery.pages.dev).
+## 🧰 Autres projets
+
+| Projet | Description | Stack |
+|---|---|---|
+| [**myDeVinci — Thème sombre**](https://github.com/mincho95/devinci-dark-firefox) | Extension Firefox [publiée sur le catalogue Mozilla](https://addons.mozilla.org/fr/firefox/addon/mydevinci-th%C3%A8me-sombre/) : thème sombre sans toucher au HTML, recoloration par luminance WCAG, signature et publication automatisées. | JavaScript · CSS · WebExtensions |
+| [**EnderLauncher**](https://github.com/mincho95/EnderLauncher) | Launcher Minecraft moddé : service de distribution du pack (nginx en conteneur, tunnel Cloudflare), panneau de gestion des mods par tunnel SSH, mises à jour automatiques. | Electron · Node.js · nginx |
+| [**Portfolio**](https://paul-fery.pages.dev) | Études de cas, site statique sans dépendance, CSP stricte, tests et CI. | HTML · CSS · JS |
+
+> Les applications en production (Huis) sont détaillées sur [mon portfolio](https://paul-fery.pages.dev).
 
 ---
 
 ## 🛠️ Compétences
+
+**IA & agents**
+
+![LLM locaux](https://img.shields.io/badge/LLM_locaux-MLX_·_llama.cpp_·_Ollama-0e7c93?style=for-the-badge)
+![Tool calling](https://img.shields.io/badge/Tool_calling-agents-0e7c93?style=for-the-badge)
+![Évaluation](https://img.shields.io/badge/Évaluation-benchmarks_·_juge_LLM-0e7c93?style=for-the-badge)
+![Sécurité](https://img.shields.io/badge/Sécurité-anti--injection_·_sandbox-0e7c93?style=for-the-badge)
+![Claude Code](https://img.shields.io/badge/Claude_Code-headless-0e7c93?style=for-the-badge)
 
 **Langages**
 
