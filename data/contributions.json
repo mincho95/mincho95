@@ -1,8 +1,8 @@
 {
  "user": "mincho95",
  "stats": {
-  "total": 98,
-  "current_streak": 5,
+  "total": 99,
+  "current_streak": 6,
   "longest_streak": 50,
   "best_day": {
    "date": "2026-12-04",
@@ -21,7 +21,7 @@
    "2026-09": 8,
    "2026-10": 24,
    "2026-11": 32,
-   "2026-12": 26
+   "2026-12": 27
   }
  },
  "days": [
@@ -1847,6 +1847,11 @@
   },
   {
    "date": "2026-12-20",
+   "level": 1,
+   "count": 1
+  },
+  {
+   "date": "2026-12-21",
    "level": 0,
    "count": 0
   }
